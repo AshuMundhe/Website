@@ -1,0 +1,373 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Divine Capital Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-background text-foreground font-sans">
+    <div id="root">
+      <nav class="fixed inset-x-0 top-0 z-50 border-b border-gray-100 bg-[#0a0a0a] shadow-sm backdrop-blur-sm">
+        <div class="container mx-auto flex items-center justify-between px-6 py-4">
+          <a href="#hero" class="flex items-center gap-2">
+            <span class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+            <span class="font-serif text-xl font-bold tracking-tight">DIVINE</span>
+          </a>
+          <div class="hidden md:flex items-center gap-8">
+            <a href="#about" class="text-sm font-sans uppercase tracking-wider text-muted-foreground hover:text-primary transition-colors duration-300">About</a>
+            <a href="#services" class="text-sm font-sans uppercase tracking-wider text-muted-foreground hover:text-primary transition-colors duration-300">Services</a>
+            <a href="#approach" class="text-sm font-sans uppercase tracking-wider text-muted-foreground hover:text-primary transition-colors duration-300">Approach</a>
+            <a href="#contact" class="text-sm font-sans uppercase tracking-wider text-muted-foreground hover:text-primary transition-colors duration-300">Contact</a>
+          </div>
+          <a href="#contact" class="hidden md:inline-flex px-6 py-2 border border-primary/30 text-primary text-sm uppercase tracking-wider hover:bg-primary/10 transition duration-300">Connect</a>
+          <button class="md:hidden text-foreground" aria-label="Open navigation">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <main class="pt-28">
+        <section id="hero" class="relative min-h-[calc(100vh-7rem)] flex items-center justify-center overflow-hidden bg-gradient-radial">
+          <div class="absolute inset-0 opacity-[0.03]" style="background-image: linear-gradient(hsl(var(--primary)) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--primary)) 1px, transparent 1px); background-size: 100px 100px;"></div>
+          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-primary/5 blur-[150px] pointer-events-none"></div>
+          <div class="container relative z-10 px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+              <div class="flex flex-col items-center mb-12">
+                <div class="w-3 h-3 bg-primary mb-3 rotate-45"></div>
+
+                  <div class="flex flex-col items-center mb-12">
+    <div class="w-3 h-3 bg-primary rotate-45 mb-4"></div>
+    <h1 class="font-serif font-semibold text-gradient-gold text-8xl tracking-tighter mb-4">DIVINE</h1>
+    <div class="h-px bg-gradient-to-r from-transparent via-primary to-transparent my-2 max-w-[200px]" style="width: 100%;"></div>
+    <div class="my-2 mx-auto h-px max-w-[200px] bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+              <p class="font-sans font-light uppercase tracking-[0.5em] text-base text-muted-foreground">Capital Services</p>
+              </div>
+              <p class="mb-8 text-2xl leading-relaxed text-foreground/90 md:text-3xl lg:text-4xl">Architecting Your Path to <span class="text-gradient-gold">Public Markets</span></p>
+              <p class="mb-12 text-lg italic text-muted-foreground md:text-xl">"Empowering Wealth Beyond Generations"</p>
+              <div class="flex flex-col gap-4 sm:flex-row sm:justify-center sm:items-center">
+                <a href="#services" class="group relative overflow-hidden rounded px-8 py-4 bg-primary text-primary-foreground text-sm uppercase tracking-widest transition-all duration-300 hover:shadow-gold">
+                  <span class="relative z-10">Explore Our Services</span>
+                  <div class="absolute inset-0 bg-gold-light translate-x-full transition-transform duration-500 group-hover:translate-x-0"></div>
+                </a>
+                <a href="#about" class="rounded border border-border px-8 py-4 text-sm uppercase tracking-widest text-foreground transition-all duration-300 hover:border-primary/50 hover:text-primary">Learn More</a>
+              </div>
+            </div>
+            <div class="absolute bottom-12 left-1/2 -translate-x-1/2">
+              <div class="flex flex-col items-center gap-2">
+                <div class="h-8 w-px bg-gradient-to-b from-primary to-transparent"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="relative overflow-hidden bg-card py-32">
+          <div class="absolute left-0 top-0 w-full h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
+          <div class="absolute left-0 bottom-0 w-full h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
+          <div class="container px-6">
+            <div class="max-w-6xl mx-auto">
+              <div class="text-center mb-20">
+                <span class="mb-4 block text-sm uppercase tracking-[0.3em] text-primary font-sans">Who We Are</span>
+                <h2 class="mb-6 text-4xl font-serif md:text-5xl text-foreground">A Consortium of <span class="text-gradient-gold">Elite Investors</span></h2>
+                <div class="mx-auto h-px w-20 bg-primary"></div>
+              </div>
+              <div class="grid gap-16 md:grid-cols-2 items-center">
+                <div>
+                  <p class="mb-6 text-lg leading-relaxed text-foreground/80">Divine Capital Services stands as a distinguished consortium of seasoned investors, dedicated to empowering ambitious companies on their journey to the public markets.</p>
+                  <p class="mb-6 text-lg leading-relaxed text-foreground/80">We invest with conviction—both on our own capacity and by orchestrating a network of institutional and private investors to complete funding rounds of any scale.</p>
+                  <p class="text-muted-foreground leading-relaxed">Our commitment extends beyond capital. We provide comprehensive, end-to-end services designed to transform promising ventures into publicly traded success stories, ensuring a fair and timely exit for all stakeholders.</p>
+                </div>
+                <div class="relative">
+                  <div class="aspect-square relative">
+                    <div class="absolute inset-4 border border-primary/20"></div>
+                    <div class="absolute inset-8 border border-primary/10"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                      <div class="text-center">
+                        <div class="mx-auto mb-6 h-4 w-4 bg-primary rotate-45"></div>
+                        <p class="max-w-xs text-2xl italic leading-relaxed text-foreground font-serif md:text-3xl">"Where Vision Meets Capital"</p>
+                        <div class="mx-auto mt-6 h-px w-16 bg-primary"></div>
+                      </div>
+                    </div>
+                    <div class="absolute top-0 left-0 h-8 w-8 border-t border-l border-primary"></div>
+                    <div class="absolute top-0 right-0 h-8 w-8 border-t border-r border-primary"></div>
+                    <div class="absolute bottom-0 left-0 h-8 w-8 border-b border-l border-primary"></div>
+                    <div class="absolute bottom-0 right-0 h-8 w-8 border-b border-r border-primary"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="services" class="relative bg-background py-32">
+          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none h-[600px] w-[600px] rounded-full bg-primary/3 blur-[200px]"></div>
+          <div class="container px-6">
+            <div class="text-center mb-20">
+              <span class="mb-4 block text-sm uppercase tracking-[0.3em] text-primary font-sans">Our Services</span>
+              <h2 class="mb-6 text-4xl font-serif md:text-5xl text-foreground">End-to-End <span class="text-gradient-gold">Capital Solutions</span></h2>
+              <p class="mx-auto max-w-2xl text-muted-foreground">From initial investment to public listing, we provide the complete suite of services your company needs to thrive in the public markets.</p>
+              <div class="mx-auto mt-8 h-px w-20 bg-primary"></div>
+            </div>
+            <div class="grid gap-8 max-w-6xl mx-auto lg:grid-cols-3 md:grid-cols-2">
+              <article class="group relative overflow-hidden rounded border border-border bg-card p-8 transition-all duration-500 hover:border-primary/30">
+                <div class="absolute inset-0 bg-primary/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                <div class="absolute top-0 right-0 h-12 w-12 overflow-hidden">
+                  <div class="absolute top-0 right-0 h-12 w-px bg-gradient-to-b from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                  <div class="absolute top-0 right-0 h-px w-12 bg-gradient-to-l from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                </div>
+                <div class="relative">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mb-6 h-8 w-8 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                    <polyline points="16 7 22 7 22 13"></polyline>
+                  </svg>
+                  <h3 class="mb-4 text-xl font-serif text-foreground">Capital Raising</h3>
+                  <p class="text-sm leading-relaxed text-muted-foreground">We invest from our own reserves and mobilize our extensive network of investors to complete funding rounds tailored to your company&#8217;s growth stage.</p>
+                </div>
+              </article>
+
+              <article class="group relative overflow-hidden rounded border border-border bg-card p-8 transition-all duration-500 hover:border-primary/30">
+                <div class="absolute inset-0 bg-primary/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                <div class="absolute top-0 right-0 h-12 w-12 overflow-hidden">
+                  <div class="absolute top-0 right-0 h-12 w-px bg-gradient-to-b from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                  <div class="absolute top-0 right-0 h-px w-12 bg-gradient-to-l from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                </div>
+                <div class="relative">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mb-6 h-8 w-8 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                  <h3 class="mb-4 text-xl font-serif text-foreground">Investor Syndication</h3>
+                  <p class="text-sm leading-relaxed text-muted-foreground">Leveraging our consortium of institutional and private investors, we assemble the right mix of capital partners aligned with your vision.</p>
+                </div>
+              </article>
+
+              <article class="group relative overflow-hidden rounded border border-border bg-card p-8 transition-all duration-500 hover:border-primary/30">
+                <div class="absolute inset-0 bg-primary/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                <div class="absolute top-0 right-0 h-12 w-12 overflow-hidden">
+                  <div class="absolute top-0 right-0 h-12 w-px bg-gradient-to-b from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                  <div class="absolute top-0 right-0 h-px w-12 bg-gradient-to-l from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                </div>
+                <div class="relative">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mb-6 h-8 w-8 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path>
+                    <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path>
+                    <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path>
+                    <path d="M10 6h4"></path>
+                    <path d="M10 10h4"></path>
+                    <path d="M10 14h4"></path>
+                    <path d="M10 18h4"></path>
+                  </svg>
+                  <h3 class="mb-4 text-xl font-serif text-foreground">Banker Selection</h3>
+                  <p class="text-sm leading-relaxed text-muted-foreground">We identify and engage top-tier investment bankers who bring the expertise and relationships essential for a successful market debut.</p>
+                </div>
+              </article>
+
+              <article class="group relative overflow-hidden rounded border border-border bg-card p-8 transition-all duration-500 hover:border-primary/30">
+                <div class="absolute inset-0 bg-primary/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                <div class="absolute top-0 right-0 h-12 w-12 overflow-hidden">
+                  <div class="absolute top-0 right-0 h-12 w-px bg-gradient-to-b from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                  <div class="absolute top-0 right-0 h-px w-12 bg-gradient-to-l from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                </div>
+                <div class="relative">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mb-6 h-8 w-8 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <circle cx="12" cy="12" r="6"></circle>
+                    <circle cx="12" cy="12" r="2"></circle>
+                  </svg>
+                  <h3 class="mb-4 text-xl font-serif text-foreground">Anchor Placement</h3>
+                  <p class="text-sm leading-relaxed text-muted-foreground">Our strategic approach ensures cornerstone investors are secured early, building momentum and credibility for your offering.</p>
+                </div>
+              </article>
+
+              <article class="group relative overflow-hidden rounded border border-border bg-card p-8 transition-all duration-500 hover:border-primary/30">
+                <div class="absolute inset-0 bg-primary/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                <div class="absolute top-0 right-0 h-12 w-12 overflow-hidden">
+                  <div class="absolute top-0 right-0 h-12 w-px bg-gradient-to-b from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                  <div class="absolute top-0 right-0 h-px w-12 bg-gradient-to-l from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                </div>
+                <div class="relative">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mb-6 h-8 w-8 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                    <rect x="2" y="6" width="20" height="14" rx="2"></rect>
+                  </svg>
+                  <h3 class="mb-4 text-xl font-serif text-foreground">IPO Execution</h3>
+                  <p class="text-sm leading-relaxed text-muted-foreground">From regulatory compliance to roadshow strategy, we orchestrate every element required to list your company on the public markets.</p>
+                </div>
+              </article>
+
+              <article class="group relative overflow-hidden rounded border border-border bg-card p-8 transition-all duration-500 hover:border-primary/30">
+                <div class="absolute inset-0 bg-primary/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                <div class="absolute top-0 right-0 h-12 w-12 overflow-hidden">
+                  <div class="absolute top-0 right-0 h-12 w-px bg-gradient-to-b from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                  <div class="absolute top-0 right-0 h-px w-12 bg-gradient-to-l from-primary to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+                </div>
+                <div class="relative">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mb-6 h-8 w-8 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                  <h3 class="mb-4 text-xl font-serif text-foreground">Strategic Exit</h3>
+                  <p class="text-sm leading-relaxed text-muted-foreground">We structure fair exit pathways aligned with your company&#8217;s growth trajectory, ensuring value realization for all stakeholders.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="approach" class="relative overflow-hidden bg-card py-32">
+          <div class="absolute left-0 top-0 w-full h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
+          <div class="container px-6">
+            <div class="text-center mb-20">
+              <span class="mb-4 block text-sm uppercase tracking-[0.3em] text-primary font-sans">Our Approach</span>
+              <h2 class="mb-6 text-4xl font-serif md:text-5xl text-foreground">The <span class="text-gradient-gold">Divine</span> Process</h2>
+              <p class="mx-auto max-w-2xl text-muted-foreground">A methodical journey from private enterprise to public market success.</p>
+              <div class="mx-auto mt-8 h-px w-20 bg-primary"></div>
+            </div>
+            <div class="mx-auto max-w-4xl relative">
+              <div class="absolute left-8 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-primary/30 to-transparent"></div>
+              <div class="relative mb-16 flex flex-col gap-8 md:flex-row" aria-label="Step 1: Discovery">
+                <div class="absolute left-8 md:left-1/2 -translate-x-1/2 flex h-16 w-16 items-center justify-center rounded-full border border-primary bg-background text-primary font-serif text-xl">01</div>
+                <div class="ml-24 md:ml-0 md:w-[calc(50%-4rem)] md:pr-8 md:text-right">
+                  <h3 class="mb-3 text-2xl font-serif text-foreground">Discovery</h3>
+                  <p class="text-muted-foreground leading-relaxed">We begin with a comprehensive assessment of your company&#8217;s vision, market position, and capital requirements.</p>
+                </div>
+                <div class="hidden md:block md:w-[calc(50%-4rem)]"></div>
+              </div>
+              <div class="relative mb-16 flex flex-col gap-8 md:flex-row-reverse" aria-label="Step 2: Strategic Investment">
+                <div class="absolute left-8 md:left-1/2 -translate-x-1/2 flex h-16 w-16 items-center justify-center rounded-full border border-primary bg-background text-primary font-serif text-xl">02</div>
+                <div class="ml-24 md:ml-0 md:w-[calc(50%-4rem)] md:pl-8 md:text-left">
+                  <h3 class="mb-3 text-2xl font-serif text-foreground">Strategic Investment</h3>
+                  <p class="text-muted-foreground leading-relaxed">Divine Capital commits its own capital while curating a syndicate of aligned investors to complete your funding round.</p>
+                </div>
+                <div class="hidden md:block md:w-[calc(50%-4rem)]"></div>
+              </div>
+              <div class="relative mb-16 flex flex-col gap-8 md:flex-row" aria-label="Step 3: Market Preparation">
+                <div class="absolute left-8 md:left-1/2 -translate-x-1/2 flex h-16 w-16 items-center justify-center rounded-full border border-primary bg-background text-primary font-serif text-xl">03</div>
+                <div class="ml-24 md:ml-0 md:w-[calc(50%-4rem)] md:pr-8 md:text-right">
+                  <h3 class="mb-3 text-2xl font-serif text-foreground">Market Preparation</h3>
+                  <p class="text-muted-foreground leading-relaxed">We engage premier investment bankers and secure anchor investors to build the foundation for your public offering.</p>
+                </div>
+                <div class="hidden md:block md:w-[calc(50%-4rem)]"></div>
+              </div>
+              <div class="relative mb-16 flex flex-col gap-8 md:flex-row-reverse" aria-label="Step 4: Public Listing">
+                <div class="absolute left-8 md:left-1/2 -translate-x-1/2 flex h-16 w-16 items-center justify-center rounded-full border border-primary bg-background text-primary font-serif text-xl">04</div>
+                <div class="ml-24 md:ml-0 md:w-[calc(50%-4rem)] md:pl-8 md:text-left">
+                  <h3 class="mb-3 text-2xl font-serif text-foreground">Public Listing</h3>
+                  <p class="text-muted-foreground leading-relaxed">Our team orchestrates every aspect of the IPO process, from regulatory filings to investor roadshows.</p>
+                </div>
+                <div class="hidden md:block md:w-[calc(50%-4rem)]"></div>
+              </div>
+              <div class="relative mb-16 flex flex-col gap-8 md:flex-row" aria-label="Step 5: Value Realization">
+                <div class="absolute left-8 md:left-1/2 -translate-x-1/2 flex h-16 w-16 items-center justify-center rounded-full border border-primary bg-background text-primary font-serif text-xl">05</div>
+                <div class="ml-24 md:ml-0 md:w-[calc(50%-4rem)] md:pr-8 md:text-right">
+                  <h3 class="mb-3 text-2xl font-serif text-foreground">Value Realization</h3>
+                  <p class="text-muted-foreground leading-relaxed">We structure a fair and timely exit aligned with your company&#8217;s growth, ensuring value for all stakeholders.</p>
+                </div>
+                <div class="hidden md:block md:w-[calc(50%-4rem)]"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="relative bg-background py-32">
+          <div class="pointer-events-none absolute left-1/2 bottom-0 -translate-x-1/2 h-[400px] w-[800px] rounded-full bg-primary/5 blur-[150px]"></div>
+          <div class="container px-6">
+            <div class="text-center mb-20">
+              <span class="mb-4 block text-sm uppercase tracking-[0.3em] text-primary font-sans">Contact Us</span>
+              <h2 class="mb-6 text-4xl font-serif md:text-5xl text-foreground">Begin Your <span class="text-gradient-gold">Journey</span></h2>
+              <p class="mx-auto max-w-2xl text-muted-foreground">Connect with our team to explore how Divine Capital Services can architect your path to the public markets.</p>
+              <div class="mx-auto mt-8 h-px w-20 bg-primary"></div>
+            </div>
+            <div class="mx-auto max-w-4xl">
+              <div class="mb-12 text-center">
+                <h3 class="mb-2 text-2xl font-serif text-foreground">Hardik Limbani</h3>
+                <p class="text-sm uppercase tracking-widest text-primary">Founder &amp; Managing Partner</p>
+              </div>
+              <div class="grid gap-8 mb-16 md:grid-cols-3">
+                <div class="rounded border border-border p-6 text-center transition-colors duration-300 hover:border-primary/30">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mx-auto mb-4 h-6 w-6 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <p class="mb-2 text-sm uppercase tracking-wider text-muted-foreground">Visit Us</p>
+                  <p class="text-lg font-serif text-foreground">Mumbai, India</p>
+                </div>
+                <div class="rounded border border-border p-6 text-center transition-colors duration-300 hover:border-primary/30">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mx-auto mb-4 h-6 w-6 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                  <p class="mb-2 text-sm uppercase tracking-wider text-muted-foreground">Email Us</p>
+                  <p class="text-lg font-serif text-foreground">hardik@divinecapotalservices.co</p>
+                </div>
+                <div class="rounded border border-border p-6 text-center transition-colors duration-300 hover:border-primary/30">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="mx-auto mb-4 h-6 w-6 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  <p class="mb-2 text-sm uppercase tracking-wider text-muted-foreground">Call Us</p>
+                  <p class="text-lg font-serif text-foreground">+91 91671 03137</p>
+                </div>
+              </div>
+              <div class="rounded border border-border bg-card p-8 md:p-12">
+                <form class="space-y-6">
+                  <div class="grid gap-6 md:grid-cols-2">
+                    <div>
+                      <label class="mb-2 block text-sm uppercase tracking-wider text-muted-foreground">Your Name</label>
+                      <input type="text" class="w-full rounded border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none transition-colors" placeholder="John Smith" />
+                    </div>
+                    <div>
+                      <label class="mb-2 block text-sm uppercase tracking-wider text-muted-foreground">Company</label>
+                      <input type="text" class="w-full rounded border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none transition-colors" placeholder="Your Company Name" />
+                    </div>
+                  </div>
+                  <div>
+                    <label class="mb-2 block text-sm uppercase tracking-wider text-muted-foreground">Email Address</label>
+                    <input type="email" class="w-full rounded border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none transition-colors" placeholder="john@company.com" />
+                  </div>
+                  <div>
+                    <label class="mb-2 block text-sm uppercase tracking-wider text-muted-foreground">Your Message</label>
+                    <textarea rows="4" class="w-full resize-none rounded border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none transition-colors" placeholder="Tell us about your company and capital requirements..."></textarea>
+                  </div>
+                  <button type="submit" class="w-full rounded bg-primary px-8 py-4 text-sm uppercase tracking-widest text-primary-foreground transition-colors duration-300 hover:bg-gold-light md:w-auto">Send Message</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="bg-card border-t border-border py-16">
+        <div class="container px-6">
+          <div class="mx-auto max-w-6xl">
+            <div class="mb-12 flex flex-col items-center text-center">
+              <div class="mb-6 flex flex-col items-center">
+                <div class="mb-3 h-3 w-3 rotate-45 bg-primary"></div>
+                <h1 class="text-2xl font-semibold font-serif text-gradient-gold">DIVINE</h1>
+                <div class="my-2 h-px w-full max-w-[200px] bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+                <p class="text-xs uppercase tracking-[0.3em] text-muted-foreground font-light">Capital Services</p>
+              </div>
+              <p class="max-w-md text-center text-muted-foreground">Architecting pathways to public markets with conviction, expertise, and an unwavering commitment to excellence.</p>
+            </div>
+            <div class="flex flex-col items-center justify-between gap-6 border-t border-border pt-8 md:flex-row">
+              <p class="text-sm text-muted-foreground">© 2026 Divine Capital Services. All rights reserved.</p>
+              <div class="flex flex-wrap items-center justify-center gap-6 text-sm">
+                <a href="#" class="text-muted-foreground hover:text-primary transition-colors">Privacy Policy</a>
+                <a href="#" class="text-muted-foreground hover:text-primary transition-colors">Terms of Service</a>
+                <a href="#" class="text-muted-foreground hover:text-primary transition-colors">Disclaimer</a>
+              </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-border text-center">
+              <p class="text-lg italic font-serif text-gradient-gold">"Empowering Wealth Beyond Generations"</p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

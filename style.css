@@ -1,0 +1,48 @@
+/* style.css */
+
+/* This forces the dark theme background from your target image */
+html, body {
+    background-color: #0a0a0a !important; /* Rich Black background */
+    color: #ffffff !important;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Fix for overlapping elements seen in your current output */
+#hero {
+    padding-top: 140px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+}
+
+/* The Gold Gradient DNA for the DIVINE logo */
+.text-gradient-gold {
+    background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+/* Style for the buttons to match your target */
+.btn-gold {
+    background-color: #bf953f;
+    color: #000000;
+    padding: 1rem 2.5rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    transition: all 0.3s ease;
+}
+
+.btn-outline {
+    border: 1px solid #333333;
+    color: #ffffff;
+    padding: 1rem 2.5rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
