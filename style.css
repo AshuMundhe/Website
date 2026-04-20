@@ -1,5 +1,7 @@
 /* style.css */
 
+
+
 /* This forces the dark theme background from your target image */
 html, body {
     background-color: #0a0a0a !important; /* Rich Black background */
@@ -46,3 +48,24 @@ html, body {
     text-transform: uppercase;
     transition: all 0.3s ease;
 }
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0; /* Starts invisible */
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Add delays so they appear one by one */
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.3s; }
+.delay-3 { animation-delay: 0.5s; }

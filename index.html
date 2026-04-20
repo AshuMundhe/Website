@@ -315,25 +315,41 @@
               </div>
               <div class="rounded border border-border bg-card p-8 md:p-12">
                 <form class="space-y-6">
-                  <div class="grid gap-6 md:grid-cols-2">
-                    <div>
-                      <label class="mb-2 block text-sm uppercase tracking-wider text-muted-foreground">Your Name</label>
-                      <input type="text" class="w-full rounded border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none transition-colors" placeholder="John Smith" />
-                    </div>
-                    <div>
-                      <label class="mb-2 block text-sm uppercase tracking-wider text-muted-foreground">Company</label>
-                      <input type="text" class="w-full rounded border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none transition-colors" placeholder="Your Company Name" />
-                    </div>
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                  <div class="reveal delay-1">
+                    <label class="mb-2 block text-sm uppercase tracking-[0.2em] text-gray-400">Your Name</label>
+                    <input type="text" 
+                      placeholder="John Smith" 
+                      class="w-full rounded-sm border border-white/10 bg-white/5 px-4 py-3 text-gray-100 placeholder:text-gray-600 focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37]/30 focus:outline-none transition-all duration-500 caret-[#D4AF37]" />
                   </div>
-                  <div>
-                    <label class="mb-2 block text-sm uppercase tracking-wider text-muted-foreground">Email Address</label>
-                    <input type="email" class="w-full rounded border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none transition-colors" placeholder="john@company.com" />
+
+                  <div class="reveal delay-1">
+                    <label class="mb-2 block text-sm uppercase tracking-[0.2em] text-gray-400">Company</label>
+                    <input type="text" 
+                      placeholder="Your Company Name" 
+                      class="w-full rounded-sm border border-white/10 bg-white/5 px-4 py-3 text-gray-100 placeholder:text-gray-600 focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37]/30 focus:outline-none transition-all duration-500 caret-[#D4AF37]" />
                   </div>
-                  <div>
-                    <label class="mb-2 block text-sm uppercase tracking-wider text-muted-foreground">Your Message</label>
-                    <textarea rows="4" class="w-full resize-none rounded border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none transition-colors" placeholder="Tell us about your company and capital requirements..."></textarea>
+                </div>
+
+                <div class="reveal delay-2 mb-6">
+                  <label class="mb-2 block text-sm uppercase tracking-[0.2em] text-gray-400">Email Address</label>
+                  <input type="email" 
+                    placeholder="john@company.com" 
+                    class="w-full rounded-sm border border-white/10 bg-white/5 px-4 py-3 text-gray-100 placeholder:text-gray-600 focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37]/30 focus:outline-none transition-all duration-500 caret-[#D4AF37]" />
+                </div>
+                  <div class="reveal delay-3">
+                    <label class="mb-2 block text-sm uppercase tracking-[0.2em] text-gray-400">Your Message</label>
+                    <textarea 
+                      rows="4" 
+                      class="w-full resize-none rounded-sm border border-white/10 bg-white/5 px-4 py-3 text-gray-100 placeholder:text-gray-600 focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37]/30 focus:outline-none transition-all duration-500 caret-[#D4AF37]" 
+                      placeholder="Tell us about your company and capital requirements..."></textarea>
                   </div>
-                  <button type="submit" class="w-full rounded bg-primary px-8 py-4 text-sm uppercase tracking-widest text-primary-foreground transition-colors duration-300 hover:bg-gold-light md:w-auto">Send Message</button>
+                  <div class="flex justify-center w-full mt-8">
+                    <button type="submit" 
+                      class="w-full md:w-auto px-10 py-4 bg-gradient-to-br from-[#D4AF37] via-[#F9E498] to-[#C5A028] text-gray-900 font-bold text-xs uppercase tracking-[0.15em] rounded-sm shadow-[0_10px_20px_rgba(212,175,55,0.2)] transition-all duration-300 hover:-translate-y-[2px] hover:shadow-[0_15px_30px_rgba(212,175,55,0.3)] active:translate-y-0">
+                      Send Message
+                    </button>
+                  </div>
                 </form>
               </div>
             </div>
